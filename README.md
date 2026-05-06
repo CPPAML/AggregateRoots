@@ -52,7 +52,7 @@ You need **Python 3.9 or newer**.
 Open a terminal (Mac/Linux) or Command Prompt (Windows) and run:
 
 ```bash
-git clone https://github.com/eknzie/AggregateRoots.git
+git clone https://github.com/CPPAML/AggregateRoots.git
 cd AggregateRoots
 ```
 
