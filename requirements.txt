@@ -1,0 +1,6 @@
+numpy
+matplotlib
+mpmath
+
+# Optional: install for faster pan/zoom in root_interact.py
+# pip install PyQt5
